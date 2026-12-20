@@ -1,0 +1,20 @@
+{
+  "name": "pyicat_plus",
+  "package": "pyicat-plus",
+  "version": "1.0.0",
+  "title": "مكتبة pyicat_plus للغة APL",
+  "description": "مكتبة pyicat_plus للغة APL. كلمات عربية للغة APL تلف حزمة pyicat_plus.",
+  "entry": "pyicat_plus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyicat-plus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyicat_plus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyicat_plus"
+}
