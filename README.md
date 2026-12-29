@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة pyicat_plus للغة APL
 
 مكتبة pyicat_plus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyicat_plus`.
